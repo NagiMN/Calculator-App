@@ -14,7 +14,8 @@
   "overrides": {
     "@svgr/plugin-svgo": "8.1.0",
     "postcss-svgo": "9.1.0",
-    "websocket-driver": "0.8.3"
+    "websocket-driver": "0.8.3",
+    "webpack-dev-middleware": "7.4.6"
   },
   "scripts": {
     "start": "react-scripts start",
