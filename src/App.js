@@ -73,7 +73,7 @@ class App extends Component {
         {this.state.previous.length > 0 ?
           < div className="floaty-last">{this.state.previous[this.state.previous.length - 1]}</div>
           : null}
-        <input className="result" type="text" value={this.state.current} />
+        <input className="result" type="text" value={this.state.current} readOnly />
 
         {buttons.map((btn, i) => {
           return <Button key={i} symbol={btn.symbol} cols={btn.cols} action={(symbol) => btn.action(symbol)} />
